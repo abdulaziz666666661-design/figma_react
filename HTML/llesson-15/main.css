@@ -1,0 +1,892 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+.container header nav{
+    width: 100%;
+    height: 116px;
+    border: 1px solid;
+
+}
+
+.container header nav .nav1{
+    width: 100%;
+    height: 50px;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    padding: 10px 50px;
+    background-color: #333152;
+    color: white;
+}
+.container header nav .nav1 .header select{
+    background-color: #333152;
+    border: none;
+    color: white;
+}
+.container header nav .nav1 .header{
+    display: flex;
+    gap: 20px;
+}
+.container header nav .nav1 .icons{
+    display: flex;
+    gap: 20px;
+}
+.container header nav .nav1 .i {
+    display: none;
+}
+.container header nav ul{
+    height: 20px;
+    margin-top: 20px;
+    padding: 0px 350px;
+    display: flex;
+    gap: 30px;
+    justify-content: space-evenly;
+
+}
+.container header .head{
+    width: 90%;
+      height: 540px;
+    margin: 5px 75px;
+    background-color: #C4C4C4;
+    justify-content: center;
+    text-align: center;
+    padding: 220px 44%;
+}
+.container .top p{
+    font-size: 20px;
+    margin: 10px 75px;
+
+}
+.container .boxs{
+    width: 100%;
+    display: flex;
+    gap: 94px
+}
+.container .boxs .box button{
+    position: absolute;
+    padding: 5px 15px ;
+    border-radius: 5px;
+    border: none ;
+    margin: 10px ;
+
+    
+
+}
+.container .boxs .box button:nth-child(2){
+    position: absolute;
+    margin: 45px 10px ;
+    padding: 5px 15px ;
+    color: white;
+    background-color: #333152;
+}
+.container .boxs .box4 img{
+    background-color: rgb(232, 208, 181);
+}
+
+
+.container .boxs .box3 p span{
+    color: red;
+}
+.container .boxes{
+    display: flex;
+    margin-left: 75px;
+    gap:135px ;
+}
+.container .boxes .box p{
+    color: grey;
+}
+.container .quti{
+    width: 1170px;
+    height: 315px;
+    display: flex;
+    gap: 94px;
+    margin-left: 75px;
+    margin-top: 40px;
+
+}
+.container .quti .quti4{
+    width: 270px;
+    height: 275px;
+    background-color: #EEDBBB;
+}
+.container .quti .quti4 h2{
+    margin-top:105px ;
+}
+.container .boxees{
+    width: 1170px;
+    height: 472px;
+    margin-left: 75px;
+    display: flex;
+    gap: 94px
+}
+
+
+.container .boxees .box4 img{
+    background-color: rgb(232, 208, 181);
+}
+
+
+.container .boxees .box3 p span{
+    color: red;
+}
+.container .boxees .box button{
+    padding: 5px 15px;
+    border-radius: 5px ;
+    border: none;
+    background-color: #333152;
+    color: white;
+}
+.container .med{
+    width: 1370px;
+    height: 518px;
+    margin-left: 75px;
+    display: flex;
+    gap: 200px;
+}
+.container .med .med1{
+    width:390px;
+    margin-top: 100px;
+}
+.container .med .med1 h2{
+    margin: 30px 0px;
+}
+.container .med .med1 button{
+    padding: 10px 25px;
+    margin-top: 0px;
+    background-color: white;
+    color: red;
+    border-color: red;
+    border: none;
+}
+.container footer{
+    width: 100%;
+    height: 400px;
+    display: flex;
+    gap: 150px;
+    padding: 80px 150px;
+    background-color: #F6F6F7;
+    margin-top: 50px;
+}
+.container footer .footer1{
+    width: 160px;
+    height: 100px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 20px;
+}
+.container footer .footer i{
+    color: gray;
+}
+
+.container footer h2{
+    margin: 20px 0px;
+}
+
+.container footer p{
+    line-height: 30px;
+}
+.container footer .footer4 i{
+    color: #935BBE;
+    font-size:20px ;
+
+}
+.container footer .footer4 i{
+    color: #4a37ca;
+    font-size:20px ;
+
+}
+.container footer .footer4 i{
+    color: #43d01c;
+    font-size:20px ;
+
+}
+@media screen and (max-width: 447px) {
+    .container header nav{
+    height: auto;
+
+}
+
+.container header nav .nav1{
+    height: auto;
+    display: flex;
+    padding: 10px 20px;
+}
+.container header nav .nav1 .header select{
+    display: flex;
+}
+.container header nav .nav1 .header{
+    display: none;
+    height: auto;
+    gap: 00px;
+}
+.container header nav .nav1 .icons{
+    display: none;
+}
+.container header nav .nav1 .i i{
+    display: flex;
+}
+.container header nav ul{
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    padding: 0px 20px;
+    flex-wrap: wrap;
+
+}
+.container header .head{
+    width: 90%;
+    height: auto;
+    margin: 25px;
+    padding: 150px;
+}
+.container .top p{
+    font-size: 20px;
+    margin: 25px;
+
+}
+.container .boxs{
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    line-height: 30px;
+    gap: 0px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.container .boxs .box{
+    margin: 30px 0px;
+}
+
+.container .boxs .box button:nth-child(2){
+    position: absolute;
+    margin: 45px 10px ;
+    padding: 5px 15px ;
+}
+.container .boxs .box3 button:nth-child(3){
+    position: absolute;
+    bottom: -395px;
+    
+}
+
+
+.container .boxes{
+    flex-wrap: wrap;
+    margin-left: 0px;
+    gap:0px ;
+    justify-content: space-around;
+}
+
+.container .quti{
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 0px;
+    margin-left: 0px;
+    margin-top: 40px;
+
+}
+.container .quti .aa{
+    margin: 30px 0px;
+}
+.container .quti .quti4{
+    width: 270px;
+    height: 275px;
+    margin-bottom: 70px;
+}
+.container .quti .quti4 h2{
+    margin-top:105px ;
+}
+.container .boxees{
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    flex-wrap: wrap;
+    gap: 0px;
+    justify-content: space-around;
+}
+.container .boxees .box button{
+    position: absolute;
+ 
+
+    
+
+}
+
+
+.container .boxees .box3 button:nth-child(2){
+    position: absolute;
+    bottom: -1745px;
+    
+}
+
+
+.container .med{
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 0px;
+}
+.container .med .med1{
+    width:390px;
+    margin-top: 100px;
+}
+.container .med .immg{
+    width: 90%;
+    margin: 20px 0px;
+}
+.container .med .immg img{
+    width: 100%;
+}
+.container .med .med1 h2{
+    margin: 30px 0px;
+}
+.container .med .med1 button{
+    padding: 10px 25px;
+    margin-top: 0px;
+    background-color: white;
+    color: red;
+    border-color: red;
+    border: none;
+}
+.container footer{
+    height: auto;
+    gap: 50px;
+    padding: 250px 150px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.container footer .footer1{
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 20px;
+}
+}
+@media screen and (min-width: 447px) and (max-width: 769px){
+        .container header nav{
+    height: auto;
+
+}
+
+.container header nav .nav1{
+    height: auto;
+    display: flex;
+    padding: 10px 20px;
+}
+.container header nav .nav1 .header select{
+    display: none;
+}
+.container header nav .nav1 .header{
+    display: none;
+    height: auto;
+    gap: 00px;
+}
+.container header nav .nav1 .icons{
+    display: none;
+}
+.container header nav .nav1 .i i{
+    display: flex;
+}
+.container header nav ul{
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    padding: 0px 20px;
+    flex-wrap: wrap;
+
+}
+.container header .head{
+    width: 90%;
+    height: auto;
+    margin: 25px;
+    
+    padding: 150px;
+}
+.container .top p{
+    font-size: 20px;
+    margin: 25px;
+
+}
+.container .boxs{
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    line-height: 30px;
+    gap: 0px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.container .boxs .box{
+    margin: 30px 0px;
+}
+
+.container .boxs .box button:nth-child(2){
+    position: absolute;
+    margin: 45px 10px ;
+    padding: 5px 15px ;
+}
+.container .boxs .box3 button:nth-child(3){
+    position: absolute;
+    bottom: -395px;
+    
+}
+
+
+.container .boxes{
+    flex-wrap: wrap;
+    margin-left: 0px;
+    line-height: 30px;
+    gap:0px ;
+    justify-content: space-around;
+}
+.container .boxes  .box{
+    margin: 30px 0px
+}
+
+.container .quti{
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 0px;
+    margin-left: 0px;
+    margin-top: 40px;
+
+}
+.container .quti .aa{
+    margin: 30px 0px;
+}
+.container .quti .quti4{
+    width: 270px;
+    height: 275px;
+    margin-bottom: 70px;
+}
+.container .quti .quti4 h2{
+    margin-top:105px ;
+}
+.container .boxees{
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    flex-wrap: wrap;
+    gap: 0px;
+    justify-content: space-around;
+}
+.container .boxees .box button{
+    position: absolute;
+ 
+
+    
+
+}
+
+
+.container .boxees .box3 button:nth-child(2){
+    position: absolute;
+    bottom: -1745px;
+    
+}
+
+
+.container .med{
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 0px;
+}
+.container .med .med1{
+    width:390px;
+    margin-top: 100px;
+}
+.container .med .immg{
+    width: 90%;
+    margin: 20px 0px;
+}
+.container .med .immg img{
+    width: 100%;
+}
+.container .med .med1 h2{
+    margin: 30px 0px;
+}
+.container .med .med1 button{
+    padding: 10px 25px;
+    margin-top: 0px;
+    background-color: white;
+    color: red;
+    border-color: red;
+    border: none;
+}
+.container footer{
+    height: auto;
+    gap: 50px;
+    padding: 250px 150px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.container footer .footer1{
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 20px;
+}
+}
+@media screen and (min-width: 769px) and (max-width: 990px){
+    .container header nav{
+    height: auto;
+
+}
+
+.container header nav .nav1{
+    height: auto;
+    display: flex;
+    padding: 10px 20px;
+}
+.container header nav .nav1 .header select{
+    display: none;
+}
+.container header nav .nav1 .header{
+    display: none;
+    height: auto;
+    gap: 00px;
+}
+.container header nav .nav1 .icons{
+    display: flex;
+}
+.container header nav .nav1 .i i{
+    display: none;
+}
+.container header nav ul{
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    padding: 0px 20px;
+    flex-wrap: wrap;
+
+}
+.container header .head{
+    width: 90%;
+    height: auto;
+    margin: 40px;
+    
+    padding: 150px;
+}
+.container .top p{
+    font-size: 20px;
+    margin: 25px;
+
+}
+.container .boxs{
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    line-height: 30px;
+    gap: 0px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.container .boxs .box{
+    margin: 30px 0px;
+}
+
+.container .boxs .box button:nth-child(2){
+    position: absolute;
+    margin: 45px 10px ;
+    padding: 5px 15px ;
+}
+.container .boxs .box3 button:nth-child(3){
+    position: absolute;
+    bottom: -395px;
+    
+}
+
+
+.container .boxes{
+    flex-wrap: wrap;
+    margin-left: 0px;
+    line-height: 30px;
+    gap:0px ;
+    justify-content: space-around;
+}
+.container .boxes  .box{
+    margin: 30px 0px
+}
+
+.container .quti{
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 0px;
+    margin-left: 0px;
+    margin-top: 40px;
+
+}
+.container .quti .aa{
+    margin: 30px 0px;
+}
+.container .quti .quti4{
+    width: 270px;
+    height: 275px;
+    margin-bottom: 70px;
+}
+.container .quti .quti4 h2{
+    margin-top:105px ;
+}
+.container .boxees{
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    flex-wrap: wrap;
+    gap: 0px;
+    justify-content: space-around;
+}
+.container .boxees .box button{
+    position: absolute;
+ 
+
+    
+
+}
+
+
+.container .boxees .box3 button:nth-child(2){
+    position: absolute;
+    bottom: -1745px;
+    
+}
+
+
+.container .med{
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 0px;
+}
+.container .med .med1{
+    width:390px;
+    margin-top: 100px;
+}
+.container .med .immg{
+    width: 90%;
+    margin: 20px 0px;
+}
+.container .med .immg img{
+    width: 100%;
+}
+.container .med .med1 h2{
+    margin: 30px 0px;
+}
+.container .med .med1 button{
+    padding: 10px 25px;
+    margin-top: 0px;
+    background-color: white;
+    color: red;
+    border-color: red;
+    border: none;
+}
+.container footer{
+    height: auto;
+    gap: 50px;
+    padding: 250px 150px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.container footer .footer1{
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 20px;
+}
+
+}
+@media screen and (min-width: 990px) and (max-width: 1200px){
+    .container header nav{
+    height: auto;
+
+}
+
+.container header nav .nav1{
+    height: auto;
+    display: flex;
+    padding: 10px 20px;
+}
+.container header nav .nav1 .header select{
+    display: none;
+}
+.container header nav .nav1 .header{
+    display: flex;
+    height: auto;
+    gap: 00px;
+}
+.container header nav .nav1 .icons{
+    display: flex;
+}
+.container header nav .nav1 .i i{
+    display: none;
+}
+.container header nav ul{
+    width: 100%;
+    height: auto;
+    margin-top: 20px;
+    padding: 0px 20px;
+    flex-wrap: wrap;
+
+}
+.container header .head{
+    width: 90%;
+    height: auto;
+    margin: 50px;
+    
+    padding: 150px;
+}
+.container .top p{
+    font-size: 20px;
+    margin: 25px;
+
+}
+.container .boxs{
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    line-height: 30px;
+    gap: 0px;
+    justify-content: space-around;
+    flex-wrap: wrap;
+}
+.container .boxs .box{
+    margin: 30px 0px;
+}
+
+.container .boxs .box button:nth-child(2){
+    position: absolute;
+    margin: 45px 10px ;
+    padding: 5px 15px ;
+}
+.container .boxs .box3 button:nth-child(3){
+    position: absolute;
+    bottom: -395px;
+    
+}
+
+
+.container .boxes{
+    flex-wrap: wrap;
+    margin-left: 0px;
+    line-height: 30px;
+    gap:0px ;
+    justify-content: space-around;
+}
+.container .boxes  .box{
+    margin: 30px 0px
+}
+
+.container .quti{
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 0px;
+    margin-left: 0px;
+    margin-top: 40px;
+
+}
+.container .quti .aa{
+    margin: 30px 0px;
+}
+.container .quti .quti4{
+    width: 270px;
+    height: 275px;
+    margin-bottom: 70px;
+}
+.container .quti .quti4 h2{
+    margin-top:105px ;
+}
+.container .boxees{
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    flex-wrap: wrap;
+    gap: 0px;
+    justify-content: space-around;
+}
+.container .boxees .box button{
+    position: absolute;
+ 
+
+    
+
+}
+
+
+.container .boxees .box3 button:nth-child(2){
+    position: absolute;
+    bottom: -1745px;
+    
+}
+
+
+.container .med{
+    width: 100%;
+    height: auto;
+    margin-left: 0px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 0px;
+}
+.container .med .med1{
+    width:390px;
+    margin-top: 100px;
+}
+.container .med .immg{
+    width: 90%;
+    margin: 20px 0px;
+}
+.container .med .immg img{
+    width: 100%;
+}
+.container .med .med1 h2{
+    margin: 30px 0px;
+}
+.container .med .med1 button{
+    padding: 10px 25px;
+    margin-top: 0px;
+    background-color: white;
+    color: red;
+    border-color: red;
+    border: none;
+}
+.container footer{
+    height: auto;
+    gap: 50px;
+    padding: 250px 150px;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    margin-top: 50px;
+}
+.container footer .footer1{
+    width: 100%;
+    height: auto;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 20px;
+}
+
+}

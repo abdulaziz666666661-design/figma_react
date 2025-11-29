@@ -1,0 +1,12 @@
+
+$text_gray:#44424B;
+$pink_color:#EA4953;
+$black_color:black;
+$white_color:#ffff;
+
+
+@mixin center{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}

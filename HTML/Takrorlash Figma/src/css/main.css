@@ -1,0 +1,160 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap");
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  list-style: none;
+  font-family: "Inter", sans-serif;
+}
+
+main {
+  padding: 20px 60px;
+  font-family: "Inter", sans-serif;
+}
+main .main_Popular {
+  width: 100%;
+}
+main .main_Popular .main_Popular_text {
+  width: 100%;
+  padding: 20px 0px;
+}
+main .main_Popular .main_Popular_text h1 {
+  font-weight: 400;
+}
+main .main_Popular .main_Popular_text .border {
+  width: 60px;
+  margin-top: 15px;
+  border: 2px solid #EA4953;
+}
+main .main_Popular .main_Popular_boxes {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+}
+main .main_Popular .main_Popular_boxes .boxes_box {
+  width: 320px;
+  position: relative;
+}
+main .main_Popular .main_Popular_boxes .boxes_box .trenddagi, main .main_Popular .main_Popular_boxes .boxes_box .yangi {
+  padding: 5px;
+  position: absolute;
+  background-color: white;
+  color: black;
+  border: none;
+  margin: 10px;
+  border-radius: 5px;
+}
+main .main_Popular .main_Popular_boxes .boxes_box .yangi {
+  background-color: #333152;
+  color: white;
+  margin: 40px 10px;
+}
+main .main_Popular .main_Popular_boxes .boxes_box .box_img {
+  width: 100%;
+}
+main .main_Popular .main_Popular_boxes .boxes_box .box_img img {
+  width: 100%;
+}
+main .main_Popular .main_Popular_boxes .boxes_box .box_text {
+  padding: 10px;
+  text-align: center;
+  line-height: 30px;
+}
+main .main_Popular .main_Popular_boxes .boxes_box .box_text p {
+  color: #44424B;
+}
+main .main_Popular .main_Popular_boxes .boxes_box .box_text h4 span {
+  color: #44424B;
+  font-weight: 300;
+  margin: 0px 6px;
+  text-decoration: line-through;
+}
+main .main_Popular .main_Popular_boxes .boxes_box .box_text h4 p {
+  color: #EA4953;
+  display: inline;
+}
+
+@media screen and (max-width: 500px) {
+  main {
+    padding: 20px 20px;
+  }
+  main .main_Popular .main_Popular_text h1 {
+    font-size: 20px;
+  }
+  main .main_Popular .main_Popular_text .border {
+    width: 50px;
+    border: 1px solid #EA4953;
+  }
+  main .main_Popular .main_Popular_boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  main .main_Popular .main_Popular_boxes .boxes_box {
+    width: 100%;
+  }
+}
+@media screen and (min-width: 500px) and (max-width: 769px) {
+  main {
+    padding: 20px 20px;
+  }
+  main .main_Popular .main_Popular_text h1 {
+    font-size: 20px;
+  }
+  main .main_Popular .main_Popular_text .border {
+    width: 50px;
+    border: 1px solid #EA4953;
+  }
+  main .main_Popular .main_Popular_boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 3px;
+  }
+  main .main_Popular .main_Popular_boxes .boxes_box {
+    width: 48%;
+  }
+}
+@media screen and (min-width: 769px) and (max-width: 990px) {
+  main {
+    padding: 20px 30px;
+  }
+  main .main_Popular .main_Popular_text h1 {
+    font-size: 30px;
+  }
+  main .main_Popular .main_Popular_text .border {
+    width: 50px;
+    border: 1px solid #EA4953;
+  }
+  main .main_Popular .main_Popular_boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 3px;
+  }
+  main .main_Popular .main_Popular_boxes .boxes_box {
+    width: 32%;
+  }
+}
+@media screen and (min-width: 990px) and (max-width: 1200px) {
+  main {
+    padding: 20px 30px;
+  }
+  main .main_Popular .main_Popular_text h1 {
+    font-size: 35px;
+  }
+  main .main_Popular .main_Popular_text .border {
+    width: 50px;
+    border: 1px solid #EA4953;
+  }
+  main .main_Popular .main_Popular_boxes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 3px;
+  }
+  main .main_Popular .main_Popular_boxes .boxes_box {
+    width: 32%;
+  }
+}/*# sourceMappingURL=main.css.map */

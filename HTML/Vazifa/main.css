@@ -1,0 +1,122 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    font: 100vh;
+    display: flex;
+    gap: 25px;
+    
+
+}
+.container .box:nth-child(1){
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: blue;
+    margin: 250px 100px;
+    animation-name: box;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    
+    
+  
+
+
+}
+@keyframes box{
+    0%{
+        transform: scale(1);
+    }
+    25%{
+        transform: scale(1.5);
+
+    }
+    50%{
+        transform: scale(1);
+
+    }
+    75%{
+        transform: scale(1);
+
+    }
+    100%{
+        transform: scale(1);
+
+    }
+
+}
+.container .box:nth-child(2){
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: blue;
+    margin: 250px 100px;
+    animation-name: box2;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    
+    
+}
+@keyframes box2{
+    0%{
+        transform: scale(1);
+    }
+    25%{
+        transform: scale(1.2);
+
+    }
+    50%{
+        transform: scale(1.5);
+
+    }
+    75%{
+        transform: scale(1);
+
+    }
+    100%{
+        transform: scale(1);
+
+    }
+
+}
+.container .box:nth-child(3){
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    background-color: blue;
+    margin: 250px 100px;
+    animation-name: box3;
+    animation-duration: 3s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    
+   
+}
+@keyframes box3{
+    0%{
+        transform: scale(1);
+    }
+    25%{
+        transform: scale(1);
+
+    }
+    50%{
+        transform: scale(1.2);
+
+    }
+    75%{
+        transform: scale(1.5);
+
+    }
+    100%{
+        transform: scale(1);
+
+    }
+
+}

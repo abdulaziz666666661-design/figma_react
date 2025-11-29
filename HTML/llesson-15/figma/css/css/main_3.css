@@ -1,0 +1,349 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+.container {
+  background-color: rgb(14, 14, 14);
+}
+.container header nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 70px;
+}
+.container header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.container header nav ul li a {
+  color: white;
+}
+.container header nav .button {
+  display: flex;
+  gap: 35px;
+}
+.container header nav .button button {
+  padding: 10px 35px;
+  color: white;
+  background-color: #FF6600;
+  border: 1px solid #FF6600;
+}
+.container header nav .button button:hover {
+  border-radius: 7px;
+  border: 2px solid #FF6600;
+  background-color: transparent;
+}
+.container header nav .button select {
+  border: none;
+  color: white;
+  background-color: transparent;
+}
+.container header nav .fa-bars {
+  display: none;
+  color: white;
+}
+.container header .header {
+  margin: 100px 0px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white;
+}
+.container header .header .header_boxes {
+  width: 50%;
+}
+.container header .header .header_boxes .box_text h1 {
+  margin: 40px 0px;
+  font-size: 45px;
+}
+.container header .header .header_boxes .box_text h2 {
+  margin: 30px 0px;
+}
+.container header .header .header_boxes .box_text p {
+  font-size: 18px;
+}
+.container header .header .header_boxes .box_text .h2 {
+  display: flex;
+}
+.container header .header .header_boxes .box_text .h2 .h2_1 {
+  width: 49%;
+}
+.container header .header .header_boxes .box_text .h2 .h2_1 button {
+  padding: 10px 35px;
+  color: white;
+  background-color: #FF6600;
+  border: 1px solid #FF6600;
+}
+.container header .header .header_boxes .box_text .h2 .h2_1 button:hover {
+  border-radius: 7px;
+  border: 2px solid #FF6600;
+  background-color: transparent;
+}
+.container header .header .header_boxes .box_text .h2 .h2_2 {
+  width: 49%;
+}
+.container header .header .header_boxes .box_text .h2 .h2_2 button {
+  padding: 10px 35px;
+  color: white;
+  background-color: #FF6600;
+  border: 1px solid #FF6600;
+}
+.container header .header .header_boxes .box_text .h2 .h2_2 button:hover {
+  border-radius: 7px;
+  border: 2px solid #FF6600;
+  background-color: transparent;
+}
+.container header .header .header_boxes .box_img {
+  width: 100%;
+}
+.container header .header .header_boxes .box_img img {
+  width: 100%;
+}
+.container footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 150px;
+}
+.container footer .p {
+  display: flex;
+  gap: 100px;
+  line-height: 40px;
+}
+.container footer .p ul li a {
+  color: white;
+  font-size: 20px;
+}
+.container footer .i {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 40px;
+}
+.container footer .i i {
+  font-size: 35px;
+  color: white;
+}
+.container footer .i button {
+  padding: 10px 35px;
+  color: white;
+  background-color: rgb(55, 239, 55);
+  border: 1px solid rgb(55, 239, 55);
+}
+.container footer .i button:hover {
+  border-radius: 7px;
+  border: 2px solid rgb(0, 255, 115);
+  background-color: transparent;
+}
+
+@media screen and (max-width: 447px) {
+  .container header nav {
+    padding: 25px 20px;
+  }
+  .container header nav ul {
+    display: none;
+  }
+  .container header nav .button {
+    display: none;
+  }
+  .container header nav .fa-bars {
+    display: flex;
+  }
+  .container header .header {
+    padding: 0px 20px;
+    margin: 70px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+  }
+  .container header .header .header_boxes {
+    width: 100%;
+  }
+  .container header .header .header_boxes .box_text h1 {
+    margin: 30px 0px;
+    font-size: 25px;
+  }
+  .container header .header .header_boxes .box_text h2 {
+    margin: 20px 0px;
+  }
+  .container header .header .header_boxes .box_text .h2 {
+    flex-wrap: wrap;
+  }
+  .container header .header .header_boxes .box_text .h2 .h2_1 {
+    width: 100%;
+  }
+  .container header .header .header_boxes .box_text .h2 .h2_1 h2 {
+    font-size: 20px;
+  }
+  .container header .header .header_boxes .box_text .h2 .h2_2 {
+    width: 100%;
+  }
+  .container header .header .header_boxes .box_text .h2 .h2_2 h2 {
+    font-size: 20px;
+  }
+  .container footer {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 50px 20px;
+  }
+  .container footer .i {
+    display: flex;
+    gap: 25px;
+  }
+}
+@media screen and (min-width: 447px) and (max-width: 769px) {
+  .container header nav {
+    padding: 25px 20px;
+  }
+  .container header nav ul {
+    display: none;
+  }
+  .container header nav .button {
+    display: none;
+  }
+  .container header nav .fa-bars {
+    display: flex;
+  }
+  .container header .header {
+    padding: 0px 20px;
+    margin: 70px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+  }
+  .container header .header .header_boxes {
+    width: 100%;
+  }
+  .container header .header .header_boxes .box_text h1 {
+    margin: 30px 0px;
+    font-size: 35px;
+  }
+  .container header .header .header_boxes .box_text h2 {
+    margin: 20px 0px;
+  }
+  .container header .header .header_boxes .box_text .h2 .h2_1 {
+    width: 100%;
+  }
+  .container header .header .header_boxes .box_text .h2 .h2_1 h2 {
+    font-size: 20px;
+  }
+  .container header .header .header_boxes .box_text .h2 .h2_2 {
+    width: 100%;
+  }
+  .container header .header .header_boxes .box_text .h2 .h2_2 h2 {
+    font-size: 20px;
+  }
+  .container footer {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 50px 20px;
+  }
+  .container footer .i {
+    display: flex;
+    margin: 20px 0px;
+    gap: 25px;
+  }
+}
+@media screen and (min-width: 769px) and (max-width: 990px) {
+  .container header nav {
+    padding: 25px 20px;
+  }
+  .container header nav ul {
+    display: flex;
+  }
+  .container header nav .button {
+    display: none;
+  }
+  .container header nav .fa-bars {
+    display: flex;
+  }
+  .container header .header {
+    padding: 0px 20px;
+    margin: 70px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+  }
+  .container header .header .header_boxes {
+    width: 100%;
+  }
+  .container header .header .header_boxes .box_text h1 {
+    margin: 30px 0px;
+    font-size: 40px;
+  }
+  .container header .header .header_boxes .box_text h2 {
+    margin: 30px 0px;
+  }
+  .container header .header .header_boxes .box_text .h2 .h2_1 {
+    width: 100%;
+  }
+  .container header .header .header_boxes .box_text .h2 .h2_2 {
+    width: 100%;
+  }
+  .container footer {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 50px 20px;
+  }
+  .container footer .i {
+    display: flex;
+    margin: 20px 0px;
+    gap: 25px;
+  }
+}
+@media screen and (min-width: 990px) and (max-width: 1200px) {
+  .container header nav {
+    padding: 25px 20px;
+  }
+  .container header nav ul {
+    display: flex;
+  }
+  .container header nav .button {
+    display: flex;
+  }
+  .container header nav .fa-bars {
+    display: none;
+  }
+  .container header .header {
+    padding: 0px 20px;
+    margin: 70px 0px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+  }
+  .container header .header .header_boxes {
+    width: 70%;
+  }
+  .container header .header .header_boxes .box_text h1 {
+    margin: 30px 0px;
+    font-size: 40px;
+  }
+  .container header .header .header_boxes .box_text h2 {
+    margin: 30px 0px;
+  }
+  .container header .header .header_boxes .box_text .h2 .h2_1 {
+    width: 49%;
+  }
+  .container header .header .header_boxes .box_text .h2 .h2_2 {
+    width: 49%;
+  }
+  .container footer {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 50px 20px;
+  }
+  .container footer .i {
+    display: flex;
+    margin: 20px 0px;
+    gap: 25px;
+  }
+}

@@ -1,0 +1,73 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    width: 700px;
+    height: 700px;
+    background-color: rgba(0, 0, 0, 0.451);
+    position: absolute;
+    left: 435px;
+    top: 10px;
+}
+.container .box{
+    width: 150px;
+    height: 150px;
+    background-color: aqua;
+    color: white;
+    border-radius: 15px;
+    position: absolute;
+    font-size: 30PX;
+}
+.container .box_1{
+    left: 275PX;
+
+}
+.container .box_2{
+    right: 100PX;
+    TOP: 100px;
+}
+.container .box_3{
+    right: 0PX;
+    top: 275px;
+
+}
+.container .box_4{
+    right: 100PX;
+    bottom: 100px;
+}
+.container .box_5{
+    left: 275PX;
+    bottom: 0px;
+
+}
+.container .box_6{
+    left: 100PX;
+    bottom: 100px;
+}
+.container .box_7{
+    left: 0PX;
+    top: 275px;
+
+}
+.container .box_8{
+    left: 100PX;
+    TOP: 100px;
+}
+.container .box_9{
+    width: 200px;
+    height: 200px;
+    background-color: rgb(106, 179, 253);
+    border-radius: 50%;
+    left: 250px;
+    top: 250px;
+}
+.container .box p{
+    margin-top: 60px;
+    margin-left: 20px;
+}
+.container .box_9 p{
+    margin-top: 90px;
+    margin-left: 10px;
+}

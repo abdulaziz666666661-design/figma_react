@@ -1,0 +1,50 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container .boxes{
+    width: 90%;
+    height: 90vh;
+    border: 5px solid;
+    position: absolute;
+    left: 70px;
+    top: 30px;
+
+}
+.container .boxes .box{
+    width: 100px;
+    height: 100px;
+    border: 5px solid;
+
+}
+.container .boxes .box_3{
+    width: 200px;
+    height: 200px;
+    border-radius: 50%;
+    border: 5px solid;
+    position: absolute;
+    left: 550px;
+    top: 200px;
+}
+.container .boxes .box_1{
+    position: absolute;
+    left: 50px;
+    top: 50px;
+}
+.container .boxes .box_2{
+    position: absolute;
+    left: 1200px;
+    top: 50px;
+}
+.container .boxes .box_4{
+    position: absolute;
+    left: 1200px;
+    top: 480px;
+}
+.container .boxes .box_5{
+    position: absolute;
+    left: 50px;
+    top: 480px;
+}

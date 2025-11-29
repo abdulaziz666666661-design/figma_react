@@ -1,0 +1,51 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    font: 100vh;
+    display: flex;
+    gap: 25px;
+    justify-content: center;
+    
+
+}
+.container .box{
+    width: 30px;
+    height: 300px;
+    
+    background-color: cadetblue;
+    margin: 250px 100px;
+    animation-name: box;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    overflow: visible;
+  
+
+
+}
+.container .box:nth-child(2){
+    animation-name: box;
+    animation-duration: 1s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+    overflow: visible;
+}
+@keyframes box{
+    0%{
+        transform: scale(1.8);
+        background-color: red;
+
+
+    }
+    100%{
+        transform: scale(.2);
+        background-color: blue;
+    }
+}

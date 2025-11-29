@@ -1,0 +1,448 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+
+}
+
+.container {
+    max-width: 1500px;
+    margin: 0 auto;
+
+}
+
+$white: white;
+$button: #FF6600;
+$grey: rgba(255, 244, 244, 0.389);
+
+.blog {
+    background-color: #252525;
+
+    header {
+        nav {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 70px;
+
+            ul {
+                display: flex;
+                align-items: center;
+
+                li {
+                    a {
+                        color: $white;
+                    }
+                }
+
+                gap: 35px;
+            }
+
+            .button {
+                display: flex;
+                gap: 35px;
+
+                button {
+                    padding: 10px 35px;
+                    color: $white;
+
+                    background-color: $button;
+                    border: 1px solid $button;
+
+                }
+
+                button:hover {
+                    border-radius: 7px;
+                    border: 2px solid $button;
+                    background-color: transparent;
+                }
+
+                select {
+                    border: none;
+                    color: $white;
+
+                    background-color: transparent;
+                }
+
+            }
+
+            .fa-bars {
+                display: none;
+                color: $white;
+            }
+        }
+
+        .header {
+            color: $grey;
+            padding: 50px 120px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+
+            .header_text {
+                line-height: 25px;
+
+                p {
+                    font-size: 20px;
+                    margin: 30px 0px;
+                }
+
+                width: 60%;
+            }
+
+            .header_input {
+                width: 40%;
+
+                .input {
+                    margin: 20px 0px;
+
+                    input {
+                        width: 100%;
+                        height: 50px;
+                        background-color: #141414;
+                        border: none;
+                    }
+
+                    input:hover {
+                        background-color: #433125;
+                        border: 2px solid #FF6600;
+                        border-radius: 7px;
+                    }
+                }
+
+                button {
+                    width: 100%;
+                    padding: 15px 0px;
+                    background-color: #141414;
+                    border: none;
+                    color: $white;
+                }
+
+                button:hover {
+                    background-color: #433125;
+                    border: 2px solid #FF6600;
+                    border-radius: 7px;
+
+                }
+            }
+
+        }
+    }
+
+    main {
+        padding: 50px 120px;
+
+        .blok_1 {
+            .blok_1_boxes {
+                color: $grey;
+                display: flex;
+                justify-content: space-between;
+
+                .boxes_box {
+                    width: 45%;
+
+                    img {
+                        width: 100%;
+                    }
+
+                    h3 {
+                        margin: 20px 0px;
+                    }
+                }
+            }
+        }
+    }
+
+    footer {
+        .container {
+            display: flex;
+            justify-content: space-between;
+            padding: 50px 150px;
+
+            .p {
+                display: flex;
+                gap: 100px;
+                line-height: 40px;
+
+                ul {
+                    li {
+                        a {
+                            color: $white;
+                            font-size: 20px;
+                        }
+                    }
+                }
+            }
+
+            .i {
+                display: flex;
+                justify-content: center;
+                align-items: start;
+                gap: 40px;
+
+                i {
+                    font-size: 35px;
+                    color: $white;
+                }
+
+                button {
+                    padding: 10px 35px;
+                    color: $white;
+
+                    background-color: rgb(55, 239, 55);
+                    border: 1px solid rgb(55, 239, 55);
+
+                }
+
+                button:hover {
+                    border-radius: 7px;
+                    border: 2px solid rgb(0, 255, 115);
+                    background-color: transparent;
+                }
+            }
+        }
+    }
+}
+
+@media screen and (max-width:447px) {
+    .blog {
+
+        header {
+            nav {
+                padding: 25px 20px;
+
+
+                ul {
+                    display: none;
+
+                }
+
+                .button {
+                    display: none;
+
+
+                }
+
+                .fa-bars {
+                    display: flex;
+                }
+            }
+
+            .header {
+                padding: 50px 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+
+                .header_text {
+
+
+
+                    width: 100%;
+                }
+
+                .header_input {
+                    width: 100%;
+
+
+
+
+                }
+
+            }
+        }
+
+        main {
+            padding: 50px 20px;
+
+            .blok_1 {
+                .blok_1_boxes {
+                    flex-wrap: wrap;
+                    justify-content: center;
+
+                    .boxes_box {
+                        width: 100%;
+                    }
+                }
+            }
+        }
+
+        footer {
+            .container {
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 50px 20px;
+
+                .i {
+                    display: flex;
+
+                    gap: 25px;
+
+
+                }
+            }
+        }
+    }
+}
+
+@media screen and (min-width:447px) and (max-width:769px) {
+    .blog {
+
+        header {
+            nav {
+                padding: 25px 20px;
+
+
+                ul {
+                    display: none;
+
+                }
+
+                .button {
+                    display: none;
+
+
+                }
+
+                .fa-bars {
+                    display: flex;
+                }
+            }
+
+            .header {
+                padding: 50px 100px;
+                flex-wrap: wrap;
+                justify-content: center;
+
+                .header_text {
+
+
+
+                    width: 100%;
+                }
+
+                .header_input {
+                    width: 100%;
+
+
+
+
+                }
+
+            }
+        }
+
+        main {
+            padding: 50px 100px;
+
+            .blok_1 {
+                .blok_1_boxes {
+                    flex-wrap: wrap;
+                    justify-content: center;
+
+                    .boxes_box {
+                        width: 100%;
+                    }
+                }
+            }
+        }
+
+        footer {
+            .container {
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 50px 20px;
+
+                .i {
+                    display: flex;
+
+                    gap: 25px;
+
+
+                }
+            }
+        }
+    }
+}
+
+@media screen and (min-width:769px) and (max-width:990px) {
+    .blog {
+
+        header {
+            nav {
+                padding: 25px 20px;
+
+
+                ul {
+                    display: flex;
+
+                }
+
+                .button {
+                    display: none;
+
+
+                }
+
+                .fa-bars {
+                    display: flex;
+                }
+            }
+
+            .header {
+                padding: 50px 100px;
+                flex-wrap: wrap;
+                justify-content: center;
+
+                .header_text {
+
+
+
+                    width: 100%;
+                }
+
+                .header_input {
+                    width: 100%;
+
+
+
+
+                }
+
+            }
+        }
+
+        main {
+            padding: 50px 100px;
+
+            .blok_1 {
+                .blok_1_boxes {
+                    flex-wrap: wrap;
+                    justify-content: center;
+
+                    .boxes_box {
+                        width: 100%;
+                    }
+                }
+            }
+        }
+
+        footer {
+            .container {
+                flex-wrap: wrap;
+                justify-content: center;
+                padding: 50px 20px;
+
+                .i {
+                    display: flex;
+
+                    gap: 25px;
+
+
+                }
+            }
+        }
+    }
+}

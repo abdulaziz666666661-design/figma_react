@@ -1,0 +1,25 @@
+
+
+.container{
+    width: 95%;
+    height: 95vh;
+    display: flex;
+    justify-content: center;
+  
+    background-image: url("https://i.ytimg.com/vi/5NCR_wWWE2Q/maxresdefault.jpg");
+    background-repeat: no-repeat;
+    background-size: 100% 100% ;
+    background-position: center;
+    background-size: cover;
+  
+      align-items: center;
+
+
+}
+.bmw{
+    font-size: 100px;
+    text-align: center;
+    margin: auto;
+    color: rgb(20, 20, 140);
+
+} 

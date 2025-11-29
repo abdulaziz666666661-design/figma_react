@@ -1,0 +1,130 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    overflow: hidden;
+}
+.container{
+    height: 100vh;
+    background-color: aqua;
+    
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+}
+.container .cloud{
+    width: 300px;
+    height: 100px;
+    background-color: white;
+    position: absolute;
+    top: 100px;
+    left: -300px;
+    border-radius: 50px;
+    animation-name: Abdulaziz;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    overflow: visible;
+
+}
+.container .cloud::after{
+    width: 150px;
+    height: 150px;
+    background-color:white;
+    border-radius: 50%;
+    content: "";
+    position: absolute;
+    top: -70px;
+    left: 30px;
+
+}
+.container .cloud::before{
+    width: 120px;
+    height: 120px;
+    background-color:white;
+    border-radius: 50%;
+    content: "";
+    position: absolute;
+    top: -50px;
+    left: 120px;
+
+}
+.container .cloud:nth-child(2){
+    top: 200px;
+    animation-name: Abdulaziz;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+}
+.container .cloud:nth-child(3){
+    top: 300px;
+    animation-name: Abdulaziz;
+    animation-duration: 10s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    animation-delay: 3s;
+}
+@keyframes Abdulaziz{
+    0%{
+        left: -30%;
+    }
+    100%{
+        left: 120%;
+    }
+}
+.container .mountains{
+    width: 100%;
+    height: 300px;
+
+    display: flex;
+    justify-content: space-around;
+    overflow: visible;
+    position: relative;
+    top: 10px;
+    z-index: 1;
+
+
+}
+.container .mountains .mountain{
+    width: 300px;
+    height: 300px;
+    background-color:blue;
+    transform: rotate(45deg);
+}
+.container .mountains .mountain:nth-child(1){
+    width: 650px;
+    height: 650px;
+
+}
+.container .mountains .mountain:nth-child(3){
+    width: 650px;
+    height: 650px;
+
+}
+.sun{
+    width: 150px;
+    height: 150px;
+    background-color: yellow;
+    border-radius: 50%;
+    position: absolute;
+    left: 60%;
+    animation-name: sun;
+    animation-duration: 5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes sun{
+    0%{
+        top: 100% ;
+        
+    }
+    100%{
+        top: 0%;
+
+    }
+}

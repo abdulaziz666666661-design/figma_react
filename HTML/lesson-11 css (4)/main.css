@@ -1,0 +1,85 @@
+
+
+.container{
+    width: 79%;
+    height: 80vh;
+    
+    margin-top: 5px;
+    margin-left: 150px;
+}
+header  .header{
+    width: 100%;
+    height: 23vh;
+    background-color: black;
+}
+.container .main{
+    width: 100%;
+    height: 15vh;
+   
+   
+}
+
+
+.container main .left{
+    width: 33%;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+display: inline-block;
+ margin-top: 3px;
+
+}
+.container .center{
+    width: 33.130%;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+    display: inline-block;
+}
+.container .right{
+    width: 33.130%;
+    height: 100%;
+    background-color: rgb(0, 0, 0);
+    display: inline-block;
+}
+.comtainer .main2 {
+width: 100%;
+height: 25%;
+background-color: rgb(255, 255, 255);
+
+}
+.comtainer .main2 .chap{
+    width: 34%;
+    height: 100%;
+  
+   
+}
+.main2 .chap{
+    display: inline-block;
+   
+}
+.comtainer .main2 .orta{
+    width: 34%;
+    height: 100%;
+ 
+   
+}
+.main2 .orta{
+    display: inline-block;
+   
+ 
+}
+.comtainer .main2 .ong{
+    width: 34%;
+    height: 100%;
+   
+   
+}
+.main2 .ong{
+    display: inline-block;
+}
+
+.container .footer{
+    width: 100%;
+    height: 10vh;
+    background-color: rgb(0, 0, 0);
+}
+

@@ -1,0 +1,106 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    font: 100vh;
+   
+        
+
+}
+.container .box:nth-child(1){
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    
+    
+    
+    
+    animation-name: box;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+    position: absolute;
+    left: 80px;
+    border: 5px solid;
+  
+
+
+}
+@keyframes box{
+      0%{
+        
+        border-color: blue;
+        
+        left: 0px;
+        top: 0px;
+        
+
+
+    }
+    50%{
+        border-color: rgb(37, 213, 37);
+        
+        left: 800px;
+        top: 350px;
+        
+
+
+    }
+    100%{
+        border-color: blue;
+        
+        
+
+        top:0px ;
+        left: 1460px;
+    }
+}
+.container .box:nth-child(2){
+    width: 150px;
+    height: 20px;
+    animation-name: box2;
+    animation-duration: 2s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate-reverse;
+    position: absolute;
+}
+
+@keyframes box2{
+
+    0%{
+        width: 150px;
+        
+        background-color: blue;
+        left: 0px;
+        top: 650px;
+        
+
+
+    }
+    50%{
+        width: 300px;
+        left: 700px;
+        top: 400px;
+        background-color: rgb(37, 213, 37);
+
+
+    }
+    100%{
+        width: 150px;
+        background-color: blue;
+
+        top:650px ;
+        left: 1370px;
+    }
+}
+.container .border{
+    width: 100%;
+    height: 10px;
+    background-color: black;
+    margin-top: 665px;
+}

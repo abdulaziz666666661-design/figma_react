@@ -1,0 +1,390 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container header nav .header_2{
+    width: 1231px;
+    height: 836px;
+    margin-top: 54px;
+    margin-left: 135px;
+  
+
+}
+.container header nav .header_2 .header_3{
+    width: 1171px;
+    height: 50px;
+  
+    display: flex;
+    gap: 550px;
+      margin-top: 15px;
+    
+}
+.container header nav .header_2 .header_3 h2{
+    margin-left: 20px;
+    margin-top: 10px;
+}
+.container header nav .header_2 .header_3 h2 span{
+    color:#FF7A50;
+}
+.container header nav .header_2 .header_3 ul{
+    display: flex;
+    width: 606px;
+    height: 23px;
+    margin-top: 15px;
+    gap: 50px;
+}
+.container header nav .header_2 .header_3 ul span{
+    color:#FF7A50;
+}
+.container header nav .header_2 .header_3 ul button{
+        font-size: 15px;
+    border: none;
+    border-radius: 7px;
+    padding: 5px 10px;
+    background-color: #FF7A50;
+    color: white;
+
+}
+.container header nav .header_2 .header_4{
+    display: flex;
+    gap: 50px;
+}
+.container header nav .header_2 .header_4 h1{
+    font-size: 70px;
+    margin-top: 250px;
+    
+}
+.container header nav .header_2 .header_4 h1 span{
+    color: #FF7A50;
+}
+.container header nav .header_2 .header_4 p{
+    margin: 20px 0px;
+
+}
+.container header nav .header_2 .header_4 .button {
+    width: 328px;
+    height: 50px;
+    gap: 30px;
+    
+    display: flex;
+
+}
+.container header nav .header_2 .header_4 .button button{
+    font-size: 15px;
+    border: none;
+    border-radius: 7px;
+    padding: 10px 20px;
+    background-color: #FF7A50;
+    color: white;
+    
+}
+.container .boxes{
+    width: 1156px;
+    height: 580px;
+    margin-top: 50px;
+    margin-left: 172.5px;
+   
+    display: flex;
+    flex-wrap: wrap;
+}
+.container .boxes h2{
+    margin-left: 480px;
+}
+.container .boxes h2 span{
+    color:#FF7A50;
+}
+.container .boxes .button{
+    width: 1156px;
+    height: 70px;
+ 
+    margin-top: 30px;
+    display: flex;
+}
+.container .boxes .button button{
+    width: 210px;
+    height: 70px;
+    border-radius: 8px;
+    margin: 0px 9px;
+    align-items: center;
+
+    align-content: center;
+    border: none;
+
+}
+.container .boxes .box{
+  margin: 0px 34px;
+}
+.container .boxes .box button{
+    width: 106px;
+    height: 32px;
+    border-radius: 2px;
+    color: white;
+    background-color: #FF7A50;
+    border: none;
+
+}
+.container .boxes .box_2 p{
+    margin-top: 21px;
+
+}
+.container .boxes .button button:first-child{
+    background-color:#FF7A50;
+    color: white;
+}
+.container .boxes .a img{
+    width: 200px;
+    height: 34px;
+    margin-left: 470px;
+}
+.container .food{
+    display: flex;
+}
+.container .food .food_2{
+    width: 449px;
+    height: 497px;
+    
+    
+}
+.container .food .food_1{
+    margin-left: 150px;
+}
+.container .food .food_2 h2{
+    font-size: 36px;
+    margin: 35px 45px;
+    margin-top: 120px;
+}
+.container .food .food_2 h2 span{
+    color: #FF7A50;
+}
+.container .food .food_2 p{
+    font-size: 20px;
+    margin: 35px 45px;
+}
+.container .food .food_2 h3{
+    font-size: 24px;
+    margin: 35px 45px;
+}
+.container .food .food_2  button{
+    width: 176px;
+    height: 58px;
+    margin: 30px 45px;
+    border-bottom-right-radius: 1px;
+    border-top-left-radius: 30px;
+    border-bottom-left-radius:30px;
+    border-top-right-radius: 30px;
+    background-color: #FF7A50;
+    border: none;
+    font-size: 20px;
+    color: white;
+}
+.container .top{
+    width: 1169px;
+    height: 957px;
+    margin-left: 150px;
+}
+.container .top h1{
+    font-size: 36px;
+    margin-left: 428px;
+    margin-bottom: 40px;
+
+}
+.container .top h1 span{
+    color: #FF7A50;
+}
+.container .top .top_1{
+    width: 1169px;
+    height: 877px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 43px;
+}
+.container .top .top_1 .top_2 button{
+    width: 79px;
+    height: 33px;
+    font-size: 25px;
+    background-color: #FF7A50;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 1px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border: none;
+    color: white;
+}
+.container .top .top_1 .top_3 button{
+    width: 79px;
+    height: 33px;
+    font-size: 25px;
+    background-color: #FF7A50;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 1px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border: none;
+    color: white;
+}
+.container .top .top_1 .top_4 button{
+    width: 79px;
+    height: 33px;
+    font-size: 25px;
+    background-color: #FF7A50;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 1px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border: none;
+    color: white;
+}
+.container .top .top_1 .top_5 button{
+    width: 79px;
+    height: 33px;
+    font-size: 25px;
+    background-color: #FF7A50;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 1px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border: none;
+    color: white;
+}
+.container .top .top_1 .top_6 button{
+    width: 79px;
+    height: 33px;
+    font-size: 25px;
+    background-color: #FF7A50;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 1px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border: none;
+    color: white;
+
+}
+.container .top .top_1 .top_7 button{
+    width: 79px;
+    height: 33px;
+    font-size: 25px;
+    background-color: #FF7A50;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 1px;
+    border-top-left-radius: 30px;
+    border-top-right-radius: 30px;
+    border: none;
+    color: white;
+}
+.container .app {
+    width: 1174px;
+    height: 480px;
+    margin-left: 135px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 29px;
+    margin-top: 100px;
+}
+.container .app .app_1{
+    width: 528px;
+    height: 174px;
+    gap: 20px;
+}
+.container .app .app_1 h1{
+    font-size: 36px;
+    margin-top: 150px;
+}
+.container .app .app_1 p{
+    margin-top: 40px;
+    font-size: 22px;
+}
+.container .app .app_1 h1 span{
+    color: #FF7A50;
+}
+.container .client{
+    width: 1162px;
+    height: 631px;
+    margin-left: 100px;
+  
+}
+.container .client h1{
+    font-size: 36px;
+    margin-left: 450px;
+}
+.container .client h1 span{
+    color: #FF7A50;
+}
+.container .client .client_1{
+    display: flex;
+    margin-top: 50px;
+}
+.container .client .client_2{
+    width: 510px;
+    height: 206px;
+    font-size: 25px;
+    margin-top: 200px;
+    gap: 50px;
+    margin-left: 120px;
+  
+}
+.container .text{
+    width: 1170px;
+    height: 312px;
+    margin-left: 135px;
+    background-color: #FF7A50;
+    border-radius: 15px;
+    display: inline-block;
+    margin-top: 100px;
+   
+
+}
+.container .text h1{
+    margin-left: 300px;
+    margin-top: 30px;
+    font-size: 40px;
+     color: white;
+}
+.container .text p{
+    margin: 50px 0px 50px  300px;
+    color: white;
+}
+.container .text .text_1{
+    width: 838px;
+    height: 78px;
+    border-radius: 70px;
+    margin-left: 170px;
+    display: flex;
+    background-color: white;
+    padding: 10px;
+  
+}
+.container .text .text_1 button{
+    width: 190px;
+    height: 58px;
+    border-radius: 70px;
+    background-color: #FF7A50;
+    color: white;
+    margin-left: 460px;
+    border: none;
+
+}
+.container .text .text_1 h4{
+    margin-top: 20px;
+}
+.container footer{
+    width: 1440px;
+    height: 300px;
+    display: flex;
+    margin-left: 110px;
+    margin-top: 150px;
+
+}
+.container footer .footer{
+    width: 166px;
+    height: 245px;
+    margin: 0px 50px;
+
+}
+.container footer .footer p{
+    font-size: 20px;
+
+}
+.container footer .footer_1 h1 span{
+    color: #FF7A50;
+}

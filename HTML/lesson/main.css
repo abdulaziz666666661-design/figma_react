@@ -1,0 +1,10 @@
+.cotainer {
+  width: 100%;
+}
+.cotainer header nav .nav_naw {
+  width: 100%;
+  padding: 10px 50px;
+  background-color: #333152;
+  display: flex;
+  justify-content: space-around;
+}

@@ -1,0 +1,18 @@
+
+
+.Arrow{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(36, 36, 36);
+    color: white;
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    position: fixed;
+    border: 5px solid black;
+    margin-bottom: 0px;
+    margin-left: 0px;
+    z-index: 200;
+
+}

@@ -1,0 +1,192 @@
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    font: 100vh;
+    display: flex;
+    
+    padding: 10px;
+        
+
+}
+.container .box:nth-child(1){
+    width: 680px;
+    height: 680px;
+    border-radius: 50%;
+    background-color:white;
+    margin-left: 400px;
+    border: 2px solid;
+    
+    
+    animation-name: box;
+    animation-duration: .5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+  
+
+
+}
+
+@keyframes box{
+
+    0%{
+        background-color: rgb(255, 0, 0);
+
+    }
+    25%{
+        background-color:rgb(255, 0, 0);
+    }
+    50%{
+        background-color: rgb(255, 0, 0);
+    }
+    75%{
+        background-color: rgb(255, 0, 0);
+    }
+    100%{
+        background-color: rgb(13, 0, 252);
+    }
+} 
+.container .box:nth-child(2){
+    width: 580px;
+    height: 580px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    left: 460px;
+    top: 60px;
+    border: 2px solid;
+
+    animation-name: box2;
+    animation-duration: .5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes box2{
+
+    0%{
+        background-color: rgb(255, 0, 0);
+
+    }
+    25%{
+        background-color:rgb(255, 0, 0);
+    }
+    50%{
+        background-color: rgb(255, 0, 0);
+    }
+    75%{
+        background-color: rgb(4, 0, 255);
+    }
+    100%{
+        background-color: rgb(255, 0, 0);
+    }
+} 
+.container .box:nth-child(3){
+    width: 480px;
+    height: 480px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    left: 510px;
+    top: 110px;
+    border: 2px solid;
+
+    animation-name: box3;
+    animation-duration: .5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes box3{
+
+    0%{
+        background-color: rgb(255, 0, 0);
+
+    }
+    25%{
+        background-color:rgb(255, 0, 0);
+    }
+    50%{
+        background-color:rgb(17, 0, 255);
+    }
+    75%{
+        background-color: rgb(255, 0, 0);
+    }
+    100%{
+        background-color: rgb(255, 0, 0);
+    }
+} 
+.container .box:nth-child(4){
+    width: 380px;
+    height: 380px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    left: 560px;
+    top: 160px;
+    border: 2px solid;
+
+    animation-name: box4;
+    animation-duration: .5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes box4{
+
+    0%{
+        background-color: rgb(255, 0, 0);
+
+    }
+    25%{
+        background-color:rgb(0, 55, 255);
+    }
+    50%{
+        background-color: rgb(255, 0, 0);
+    }
+    75%{
+        background-color: rgb(255, 0, 0);
+    }
+    100%{
+        background-color: rgb(255, 0, 0);
+    }
+}
+.container .box:nth-child(5){
+    width: 280px;
+    height: 280px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    left: 610px;
+    top: 210px;
+    border: 2px solid;
+    animation-name: box5;
+    animation-duration: .5s;
+    animation-timing-function: linear;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+@keyframes box5{
+
+    0%{
+        background-color:  rgb(0, 21, 255);
+
+    }
+    25%{
+        background-color:rgb(255, 0, 0);
+    }
+    50%{
+        background-color: rgb(255, 0, 0);
+    }
+    75%{
+        background-color: rgb(255, 0, 0);
+    }
+    100%{
+        background-color: rgb(255, 0, 0);
+    }
+}

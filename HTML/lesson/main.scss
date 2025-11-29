@@ -1,0 +1,17 @@
+@import"./verible/verible.scss";
+
+.cotainer {
+    width: 100%;
+
+    header {
+        nav {
+            .nav_naw {
+                width: 100%;
+                padding: 10px 50px;
+                background-color: red;
+                display: flex;
+                justify-content: space-around;
+            }
+        }
+    }
+}

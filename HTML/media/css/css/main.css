@@ -1,0 +1,657 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+}
+
+.container {
+  background-color: #141414;
+  font-family: "Montserrat", sans-serif;
+}
+.container header {
+  background-image: url("/img/bg.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+.container header nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 70px;
+}
+.container header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.container header nav ul li a {
+  color: white;
+}
+.container header nav .button {
+  display: flex;
+  gap: 35px;
+}
+.container header nav .button button {
+  padding: 10px 35px;
+  color: white;
+  background-color: #FF6600;
+  border: 1px solid #FF6600;
+}
+.container header nav .button button:hover {
+  border-radius: 7px;
+  border: 2px solid #FF6600;
+  background-color: transparent;
+}
+.container header nav .button select {
+  border: none;
+  color: white;
+  background-color: transparent;
+}
+.container header nav .fa-bars {
+  display: none;
+}
+.container header .header {
+  padding: 50px 120px;
+}
+.container header .header .header_img {
+  background-position: center;
+}
+.container header .header .header_img .img_text {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.container header .header .header_img .img_text .text {
+  color: white;
+  padding: 150px 0px;
+}
+.container header .header .header_img .img_text .text h1 {
+  font-size: 50px;
+}
+.container header .header .header_img .img_text .text p {
+  font-size: 20px;
+  margin: 40px 0px;
+}
+.container header .header .header_img .img_text .text button {
+  padding: 10px 35px;
+  color: white;
+  background-color: #FF6600;
+  border: 1px solid #FF6600;
+}
+.container header .header .header_img .img_text .text button:hover {
+  border-radius: 7px;
+  border: 2px solid #FF6600;
+  background-color: transparent;
+}
+.container main {
+  padding: 50px 120px;
+}
+.container main .line {
+  width: 100%;
+}
+.container main .line img {
+  width: 100%;
+}
+.container main .main_ha .ha_1 img {
+  margin: 40px 0px;
+}
+.container main .main_ha .ha_2 {
+  display: flex;
+  gap: 150px;
+}
+.container main .main_ha .ha_2 .ha_text {
+  width: 55%;
+  color: white;
+}
+.container main .main_ha .ha_2 .ha_text p {
+  font-size: 20px;
+}
+.container main .main_ha .ha_2 .ha_text p:nth-child(2) {
+  margin: 40px 0px;
+}
+.container main .main_ha .ha_2 .ha_text button {
+  margin-top: 30px;
+  padding: 10px 35px;
+  color: white;
+  background-color: #FF6600;
+  border: 1px solid #FF6600;
+}
+.container main .main_ha .ha_2 .ha_text button:hover {
+  border-radius: 7px;
+  border: 2px solid #FF6600;
+  background-color: transparent;
+}
+.container main .main_blok_1 {
+  margin: 100px 0px;
+}
+.container main .main_blok_1 .blok_1_text {
+  padding: 30px 0px;
+  color: white;
+}
+.container main .main_blok_1 .blok_1_text h2 {
+  font-size: 25px;
+}
+.container main .main_blok_1 .blok_1_boxes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.container main .main_blok_1 .blok_1_boxes .boxes_box {
+  color: white;
+  margin: 40px 0px;
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  width: 45%;
+}
+.container main .main_blok_2 .blok_2_text_1 {
+  margin: 70px 0px;
+  width: 65%;
+  color: white;
+}
+.container main .main_blok_2 .blok_2_text_1 h2 {
+  font-size: 30px;
+  margin-bottom: 50px;
+}
+.container main .main_blok_2 .blok_2_text_1 p {
+  font-size: 20px;
+}
+.container main .main_blok_2 .blok_2_boxes {
+  margin: 50px 0px;
+  display: flex;
+  justify-content: space-between;
+  text-align: center;
+  line-height: 30px;
+  color: white;
+}
+.container main .main_blok_2 .blok_2_text_2 {
+  line-height: 70px;
+  font-size: 25px;
+  color: white;
+}
+.container main .main_blok_2 .blok_2_text_2 .h2 {
+  font-size: 30px;
+  display: flex;
+  gap: 40px;
+}
+.container main .main_blok_3 {
+  margin: 50px 0px;
+}
+.container main .main_blok_3 .blok_3_text {
+  padding: 40px 0px;
+}
+.container main .main_blok_3 .blok_3_text h1 {
+  font-size: 35px;
+  color: white;
+}
+.container main .main_blok_3 .blok_3_boxes {
+  padding: 0px 50px;
+  display: flex;
+  justify-content: space-between;
+}
+.container main .main_blok_3 .blok_3_boxes .boxes_box {
+  width: 23%;
+}
+.container main .main_blok_3 .blok_3_boxes .boxes_box img {
+  width: 100%;
+}
+.container main .main_blok_3 .blok_3_boxes .boxes_box p {
+  font-size: 21px;
+  color: white;
+}
+.container main .main_blok_3 .blok_3_boxes .boxes_box button {
+  color: #FF6600;
+  background-color: transparent;
+  border: none;
+  margin-top: 30px;
+}
+.container main .main_blok_4 {
+  margin: 50px 0px;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+.container main .main_blok_4 .mmm {
+  display: flex;
+  align-items: center;
+}
+.container main .main_blok_4 .mmm .blok_4_text input {
+  width: 600px;
+  height: 50px;
+  background-color: #454141;
+  border: none;
+  margin: 10px 0px;
+}
+.container main .main_blok_4 .mmm .blok_4_text input:hover {
+  background-color: transparent;
+  border: 2px solid #FF6600;
+  color: white;
+}
+.container main .main_blok_4 .mmm .blok_4_text .in input {
+  height: 100px;
+}
+.container main .main_blok_4 .mmm .blok_4_text .input {
+  display: flex;
+  justify-content: space-between;
+}
+.container main .main_blok_4 .mmm .blok_4_text .input input {
+  width: 295px;
+  height: 50px;
+}
+.container main .main_blok_4 .mmm .blok_4_text .button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.container main .main_blok_4 .mmm .blok_4_text .button button {
+  padding: 15px 30px;
+  background-color: #FF6600;
+  color: white;
+  border: none;
+}
+.container main .main_blok_4 .mmm .blok_4_text .button button:hover {
+  border-radius: 7px;
+  border: 2px solid #FF6600;
+  background-color: transparent;
+}
+.container footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 150px;
+}
+.container footer .p {
+  display: flex;
+  gap: 100px;
+  line-height: 40px;
+}
+.container footer .p ul li a {
+  color: white;
+  font-size: 20px;
+}
+.container footer .i i {
+  font-size: 35px;
+  color: white;
+}
+
+@media screen and (max-width: 447px) {
+  .container {
+    background-color: #141414;
+  }
+  .container header {
+    background-image: url("./img/Rectangle 190 (1).png");
+  }
+  .container header nav ul {
+    display: none;
+  }
+  .container header nav .button {
+    display: none;
+  }
+  .container header nav .fa-bars {
+    color: white;
+    display: flex;
+  }
+  .container header .header {
+    padding: 20px 20px;
+  }
+  .container header .header .header_img .img_text {
+    width: 100%;
+  }
+  .container header .header .header_img .img_text .text {
+    color: white;
+    padding: 50px 0px;
+  }
+  .container header .header .header_img .img_text .text h1 {
+    font-size: 35px;
+  }
+  .container header .header .header_img .img_text .text p {
+    font-size: 20px;
+  }
+  .container main {
+    padding: 50px 20px;
+  }
+  .container main .main_ha .ha_2 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 150px;
+  }
+  .container main .main_ha .ha_2 .ha_img img {
+    width: 100%;
+  }
+  .container main .main_ha .ha_2 .ha_text {
+    width: 100%;
+    color: white;
+  }
+  .container main .main_blok_1 .blok_1_boxes {
+    justify-content: center;
+  }
+  .container main .main_blok_1 .blok_1_boxes .boxes_box {
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 0px;
+    width: 100%;
+  }
+  .container main .main_blok_2 .blok_2_text_1 {
+    margin: 70px 0px;
+    width: 100%;
+    color: white;
+  }
+  .container main .main_blok_2 .blok_2_boxes {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .container main .main_blok_2 .blok_2_boxes .box {
+    width: 100%;
+    margin: 50px 0px;
+  }
+  .container main .main_blok_2 .blok_2_text_2 {
+    font-size: 20px;
+    line-height: 50px;
+  }
+  .container main .main_blok_2 .blok_2_text_2 .h2 {
+    font-size: 25px;
+    flex-wrap: wrap;
+  }
+  .container main .main_blok_3 .blok_3_boxes {
+    flex-wrap: wrap;
+  }
+  .container main .main_blok_3 .blok_3_boxes .boxes_box {
+    width: 100%;
+    margin: 40px 0px;
+  }
+  .container main .main_blok_3 .blok_3_boxes .boxes_box img {
+    width: 100%;
+  }
+  .container main .main_blok_3 .blok_3_boxes .boxes_box p {
+    font-size: 21px;
+    color: white;
+  }
+  .container main .main_blok_3 .blok_3_boxes .boxes_box button {
+    color: #FF6600;
+    background-color: transparent;
+    border: none;
+    margin-top: 30px;
+  }
+  .container main .main_blok_4 {
+    flex-wrap: wrap;
+  }
+  .container main .main_blok_4 .mmm {
+    display: flex;
+    align-items: center;
+  }
+  .container main .main_blok_4 .mmm .blok_4_text input {
+    width: 100%;
+  }
+  .container main .main_blok_4 .mmm .blok_4_text .input input {
+    width: 49%;
+  }
+  .container footer {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 50px 20px;
+  }
+  .container footer .p {
+    margin: 50px 0px;
+  }
+  .container footer .i i {
+    font-size: 35px;
+    color: white;
+  }
+}
+@media screen and (min-width: 447px) and (max-width: 769px) {
+  .container {
+    background-color: #141414;
+  }
+  .container header {
+    background-image: url("./img/Rectangle 190 (1).png");
+  }
+  .container header nav ul {
+    display: none;
+  }
+  .container header nav .button {
+    display: none;
+  }
+  .container header nav .fa-bars {
+    color: white;
+    display: flex;
+  }
+  .container header .header {
+    padding: 20px 20px;
+  }
+  .container header .header .header_img .img_text {
+    width: 100%;
+  }
+  .container header .header .header_img .img_text .text {
+    color: white;
+    padding: 50px 0px;
+  }
+  .container header .header .header_img .img_text .text h1 {
+    font-size: 35px;
+  }
+  .container header .header .header_img .img_text .text p {
+    font-size: 20px;
+  }
+  .container main {
+    padding: 50px 20px;
+  }
+  .container main .main_ha .ha_2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 150px;
+  }
+  .container main .main_ha .ha_2 .ha_img img {
+    width: 100%;
+  }
+  .container main .main_ha .ha_2 .ha_text {
+    width: 100%;
+    color: white;
+  }
+  .container main .main_blok_1 .blok_1_boxes {
+    justify-content: center;
+  }
+  .container main .main_blok_1 .blok_1_boxes .boxes_box {
+    flex-wrap: wrap;
+    text-align: center;
+    gap: 30px;
+    width: 49%;
+  }
+  .container main .main_blok_2 .blok_2_text_1 {
+    margin: 70px 0px;
+    width: 100%;
+    color: white;
+  }
+  .container main .main_blok_2 .blok_2_boxes {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .container main .main_blok_2 .blok_2_boxes .box {
+    width: 49%;
+    margin: 50px 0px;
+  }
+  .container main .main_blok_2 .blok_2_text_2 {
+    font-size: 20px;
+    line-height: 50px;
+  }
+  .container main .main_blok_2 .blok_2_text_2 .h2 {
+    font-size: 25px;
+    flex-wrap: wrap;
+  }
+  .container main .main_blok_3 .blok_3_boxes {
+    flex-wrap: wrap;
+  }
+  .container main .main_blok_3 .blok_3_boxes .boxes_box {
+    width: 100%;
+    margin: 40px 0px;
+  }
+  .container main .main_blok_3 .blok_3_boxes .boxes_box img {
+    width: 100%;
+  }
+  .container main .main_blok_3 .blok_3_boxes .boxes_box p {
+    font-size: 21px;
+    color: white;
+  }
+  .container main .main_blok_3 .blok_3_boxes .boxes_box button {
+    color: #FF6600;
+    background-color: transparent;
+    border: none;
+    margin-top: 30px;
+  }
+  .container main .main_blok_4 {
+    flex-wrap: wrap;
+  }
+  .container main .main_blok_4 .mmm {
+    display: flex;
+    align-items: center;
+  }
+  .container main .main_blok_4 .mmm .blok_4_text input {
+    width: 100%;
+  }
+  .container main .main_blok_4 .mmm .blok_4_text .input input {
+    width: 49%;
+  }
+  .container footer {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 50px 20px;
+    align-items: start;
+    gap: 50px;
+  }
+  .container footer .p {
+    margin: 0px 0px;
+  }
+  .container footer .i i {
+    font-size: 35px;
+    color: white;
+  }
+}
+@media screen and (min-width: 769px) and (max-width: 990px) {
+  .container {
+    background-color: #141414;
+  }
+  .container header {
+    background-image: url("./img/Rectangle 190 (1).png");
+  }
+  .container header nav ul {
+    display: flex;
+  }
+  .container header nav .button {
+    display: none;
+  }
+  .container header nav .fa-bars {
+    color: white;
+    display: flex;
+  }
+  .container header .header {
+    padding: 20px 20px;
+  }
+  .container header .header .header_img .img_text {
+    width: 100%;
+  }
+  .container header .header .header_img .img_text .text {
+    color: white;
+    padding: 50px 0px;
+  }
+  .container header .header .header_img .img_text .text h1 {
+    font-size: 35px;
+  }
+  .container header .header .header_img .img_text .text p {
+    font-size: 20px;
+  }
+  .container main {
+    padding: 50px 20px;
+  }
+  .container main .main_ha .ha_2 {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 150px;
+  }
+  .container main .main_ha .ha_2 .ha_img img {
+    width: 100%;
+  }
+  .container main .main_ha .ha_2 .ha_text {
+    width: 100%;
+    color: white;
+  }
+  .container main .main_blok_1 .blok_1_boxes {
+    justify-content: center;
+  }
+  .container main .main_blok_1 .blok_1_boxes .boxes_box {
+    gap: 30px;
+    width: 49%;
+  }
+  .container main .main_blok_2 .blok_2_text_1 {
+    margin: 70px 0px;
+    width: 75%;
+    color: white;
+  }
+  .container main .main_blok_2 .blok_2_boxes {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .container main .main_blok_2 .blok_2_boxes .box {
+    width: 32%;
+    margin: 50px 0px;
+  }
+  .container main .main_blok_2 .blok_2_text_2 {
+    font-size: 20px;
+    line-height: 50px;
+  }
+  .container main .main_blok_2 .blok_2_text_2 .h2 {
+    font-size: 25px;
+    flex-wrap: wrap;
+  }
+  .container main .main_blok_3 .blok_3_boxes {
+    flex-wrap: wrap;
+    justify-content: space-around;
+  }
+  .container main .main_blok_3 .blok_3_boxes .boxes_box {
+    width: 49%;
+    margin: 40px 0px;
+  }
+  .container main .main_blok_3 .blok_3_boxes .boxes_box img {
+    width: 100%;
+  }
+  .container main .main_blok_3 .blok_3_boxes .boxes_box p {
+    font-size: 21px;
+    color: white;
+  }
+  .container main .main_blok_3 .blok_3_boxes .boxes_box button {
+    color: #FF6600;
+    background-color: transparent;
+    border: none;
+    margin-top: 30px;
+  }
+  .container main .main_blok_4 {
+    flex-wrap: wrap;
+  }
+  .container main .main_blok_4 .mmm {
+    display: flex;
+    align-items: center;
+  }
+  .container main .main_blok_4 .mmm .blok_4_text input {
+    width: 100%;
+  }
+  .container main .main_blok_4 .mmm .blok_4_text .input input {
+    width: 49%;
+  }
+  .container footer {
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 50px 20px;
+    align-items: start;
+    gap: 50px;
+  }
+  .container footer .p {
+    margin: 0px 0px;
+  }
+  .container footer .i i {
+    font-size: 35px;
+    color: white;
+  }
+}

@@ -1,0 +1,52 @@
+
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.container{
+    width: 100%;
+    height: 100vh;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 80px;
+    padding: 50px;
+
+}
+.container .box{
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    transition: all 0.5s;
+}
+.container .box1:hover {
+    transform: rotate(45deg);
+
+}
+.container .box2:hover{
+    transform: rotate(-45deg);
+} 
+.container .box3:hover{
+    transform: translateX(45px);
+}
+.container .box4:hover{
+    transform: translateY(45px);
+}
+.container .box5:hover{
+    transform: scale(1.5);
+}
+.container .box6:hover{
+    transform: scale(0.5);
+
+}
+.container .box7:hover{
+    transform: skewX(45deg);
+}
+.container .box8:hover{
+    transform: skewY(45deg);
+}
+.container .box9:hover{
+    transform-origin: right;
+    transform: rotate(-45deg);
+}

@@ -1,0 +1,546 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  list-style: none;
+  text-decoration: none;
+}
+
+.container {
+  max-width: 1500px;
+  margin: 0 auto;
+}
+
+.blog {
+  background-color: #252525;
+}
+.blog header nav {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 70px;
+}
+.blog header nav ul {
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+.blog header nav ul li a {
+  color: white;
+}
+.blog header nav .button {
+  display: flex;
+  gap: 35px;
+}
+.blog header nav .button button {
+  padding: 10px 35px;
+  color: white;
+  background-color: #FF6600;
+  border: 1px solid #FF6600;
+}
+.blog header nav .button button:hover {
+  border-radius: 7px;
+  border: 2px solid #FF6600;
+  background-color: transparent;
+}
+.blog header nav .button select {
+  border: none;
+  color: white;
+  background-color: transparent;
+}
+.blog header nav .fa-bars {
+  display: none;
+  color: white;
+}
+.blog main .main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.blog main .main .main_boxes {
+  color: white;
+  width: 70%;
+}
+.blog main .main .main_boxes .boxes_box_1 h4 {
+  margin: 40px 0px;
+}
+.blog main .main .main_boxes .boxes_box_2 {
+  display: flex;
+  margin: 40px 0px;
+  justify-content: space-between;
+}
+.blog main .main .main_boxes .boxes_box_2 .box_img {
+  width: 48%;
+}
+.blog main .main .main_boxes .boxes_box_2 .box_img img {
+  width: 100%;
+}
+.blog main .main .main_boxes .boxes_box_2 .box_text {
+  width: 48%;
+  line-height: 30px;
+  display: flex;
+  align-items: center;
+}
+.blog main .main .main_boxes .boxes_box_2 .box_text p {
+  color: rgba(255, 244, 244, 0.389);
+  font-size: 20px;
+}
+.blog main .main .main_boxes .boxes_box_3 {
+  margin: 30px 0px;
+}
+.blog main .main .main_boxes .boxes_box_3 p {
+  font-size: 23px;
+  color: rgba(255, 244, 244, 0.389);
+}
+.blog main .main .main_boxes .boxes_box_4 .box_img {
+  display: flex;
+  gap: 40px;
+}
+.blog main .main .main_boxes .boxes_box_4 .box_img .img_text {
+  padding: 20px 10px;
+  margin: 20px 0px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 50px;
+}
+.blog main .main .main_boxes .boxes_box_4 .box_img .img_text .i {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.blog main .main .main_boxes .boxes_box_4 .box_img .img_text .i i {
+  font-size: 30px;
+}
+.blog main .main .main_boxes .boxes_box_4 .box_img .img_text:hover {
+  background-color: gray;
+}
+.blog main .main .main_boxes .boxes_box_5 .box {
+  display: flex;
+  padding: 30px 0px;
+  gap: 40px;
+  align-items: center;
+}
+.blog main .main .main_boxes .boxes_box_5 .box h3 {
+  margin-top: 10px;
+}
+.blog main .main_blok_4 {
+  margin: 50px 0px;
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+}
+.blog main .main_blok_4 .mmm {
+  display: flex;
+  align-items: center;
+}
+.blog main .main_blok_4 .mmm .blok_4_text input {
+  width: 600px;
+  height: 50px;
+  background-color: #454141;
+  border: none;
+  margin: 10px 0px;
+}
+.blog main .main_blok_4 .mmm .blok_4_text input:hover {
+  background-color: transparent;
+  border: 2px solid #FF6600;
+  color: white;
+}
+.blog main .main_blok_4 .mmm .blok_4_text .in input {
+  height: 100px;
+}
+.blog main .main_blok_4 .mmm .blok_4_text .input {
+  display: flex;
+  justify-content: space-between;
+}
+.blog main .main_blok_4 .mmm .blok_4_text .input input {
+  width: 295px;
+  height: 50px;
+}
+.blog main .main_blok_4 .mmm .blok_4_text .button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.blog main .main_blok_4 .mmm .blok_4_text .button button {
+  padding: 15px 30px;
+  background-color: #FF6600;
+  color: white;
+  border: none;
+}
+.blog main .main_blok_4 .mmm .blok_4_text .button button:hover {
+  border-radius: 7px;
+  border: 2px solid #FF6600;
+  background-color: transparent;
+}
+.blog footer .container {
+  display: flex;
+  justify-content: space-between;
+  padding: 50px 150px;
+}
+.blog footer .container .p {
+  display: flex;
+  gap: 100px;
+  line-height: 40px;
+}
+.blog footer .container .p ul li a {
+  color: white;
+  font-size: 20px;
+}
+.blog footer .container .i {
+  display: flex;
+  justify-content: center;
+  align-items: start;
+  gap: 40px;
+}
+.blog footer .container .i i {
+  font-size: 35px;
+  color: white;
+}
+
+@media screen and (max-width: 447px) {
+  .blog {
+    background-color: #252525;
+  }
+  .blog header nav {
+    padding: 25px 20px;
+  }
+  .blog header nav ul {
+    display: none;
+  }
+  .blog header nav .button {
+    display: none;
+  }
+  .blog header nav .fa-bars {
+    display: flex;
+  }
+  .blog main .main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .blog main .main .main_boxes {
+    width: 95%;
+  }
+  .blog main .main .main_boxes .boxes_box_1 h4 {
+    margin: 40px 0px;
+  }
+  .blog main .main .main_boxes .boxes_box_2 {
+    margin: 40px 0px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .blog main .main .main_boxes .boxes_box_2 .box_img {
+    width: 100%;
+  }
+  .blog main .main .main_boxes .boxes_box_2 .box_text {
+    width: 100%;
+    line-height: 20px;
+  }
+  .blog main .main .main_boxes .boxes_box_2 .box_text p {
+    font-size: 15px;
+  }
+  .blog main .main .main_boxes .boxes_box_3 p {
+    font-size: 15px;
+  }
+  .blog main .main .main_boxes .boxes_box_4 .box_img {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .blog main .main .main_boxes .boxes_box_4 .box_img .img_text {
+    padding: 20px 10px;
+    margin: 20px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+  }
+  .blog main .main .main_boxes .boxes_box_5 .box {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+  }
+  .blog main .main_blok_4 {
+    flex-wrap: wrap;
+  }
+  .blog main .main_blok_4 .mmm {
+    display: flex;
+    align-items: center;
+  }
+  .blog main .main_blok_4 .mmm .blok_4_text input {
+    width: 100%;
+  }
+  .blog main .main_blok_4 .mmm .blok_4_text .input input {
+    width: 49%;
+  }
+  .blog footer .container {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 50px 20px;
+  }
+  .blog footer .container .i {
+    display: flex;
+    gap: 25px;
+  }
+}
+@media screen and (min-width: 447px) and (max-width: 769px) {
+  .blog {
+    background-color: #252525;
+  }
+  .blog header nav {
+    padding: 25px 20px;
+  }
+  .blog header nav ul {
+    display: none;
+  }
+  .blog header nav .button {
+    display: none;
+  }
+  .blog header nav .fa-bars {
+    display: flex;
+  }
+  .blog main .main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .blog main .main .main_boxes {
+    width: 75%;
+  }
+  .blog main .main .main_boxes .boxes_box_1 h4 {
+    margin: 40px 0px;
+  }
+  .blog main .main .main_boxes .boxes_box_2 {
+    margin: 40px 0px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .blog main .main .main_boxes .boxes_box_2 .box_img {
+    width: 100%;
+  }
+  .blog main .main .main_boxes .boxes_box_2 .box_text {
+    width: 100%;
+    line-height: 20px;
+  }
+  .blog main .main .main_boxes .boxes_box_2 .box_text p {
+    font-size: 15px;
+  }
+  .blog main .main .main_boxes .boxes_box_3 p {
+    font-size: 15px;
+  }
+  .blog main .main .main_boxes .boxes_box_4 .box_img {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .blog main .main .main_boxes .boxes_box_4 .box_img .img_text {
+    padding: 20px 10px;
+    margin: 20px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+  }
+  .blog main .main .main_boxes .boxes_box_5 .box {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+  }
+  .blog main .main_blok_4 {
+    flex-wrap: wrap;
+  }
+  .blog main .main_blok_4 .mmm {
+    display: flex;
+    align-items: center;
+  }
+  .blog main .main_blok_4 .mmm .blok_4_text input {
+    width: 100%;
+  }
+  .blog main .main_blok_4 .mmm .blok_4_text .input input {
+    width: 49%;
+  }
+  .blog footer .container {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 50px 20px;
+  }
+  .blog footer .container .i {
+    margin: 20px 0px;
+    display: flex;
+    gap: 25px;
+  }
+}
+@media screen and (min-width: 769px) and (max-width: 990px) {
+  .blog {
+    background-color: #252525;
+  }
+  .blog header nav {
+    padding: 25px 20px;
+  }
+  .blog header nav ul {
+    display: flex;
+  }
+  .blog header nav .button {
+    display: flex;
+  }
+  .blog header nav .fa-bars {
+    display: none;
+  }
+  .blog main .main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .blog main .main .main_boxes {
+    width: 95%;
+  }
+  .blog main .main .main_boxes .boxes_box_1 h4 {
+    margin: 40px 0px;
+  }
+  .blog main .main .main_boxes .boxes_box_2 {
+    gap: 30px;
+    margin: 40px 0px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .blog main .main .main_boxes .boxes_box_2 .box_img {
+    width: 48%;
+  }
+  .blog main .main .main_boxes .boxes_box_2 .box_text {
+    width: 48%;
+    line-height: 20px;
+  }
+  .blog main .main .main_boxes .boxes_box_2 .box_text p {
+    font-size: 15px;
+  }
+  .blog main .main .main_boxes .boxes_box_3 p {
+    font-size: 15px;
+  }
+  .blog main .main .main_boxes .boxes_box_4 .box_img {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .blog main .main .main_boxes .boxes_box_4 .box_img .img_text {
+    padding: 20px 10px;
+    margin: 20px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+  }
+  .blog main .main .main_boxes .boxes_box_5 .box {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+  }
+  .blog main .main_blok_4 {
+    flex-wrap: wrap;
+  }
+  .blog main .main_blok_4 .mmm {
+    display: flex;
+    align-items: center;
+  }
+  .blog main .main_blok_4 .mmm .blok_4_text input {
+    width: 100%;
+  }
+  .blog main .main_blok_4 .mmm .blok_4_text .input input {
+    width: 49%;
+  }
+  .blog footer .container {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 50px 20px;
+  }
+  .blog footer .container .i {
+    margin: 20px 0px;
+    display: flex;
+    gap: 25px;
+  }
+}
+@media screen and (min-width: 990px) and (max-width: 1200px) {
+  .blog {
+    background-color: #252525;
+  }
+  .blog header nav {
+    padding: 25px 20px;
+  }
+  .blog header nav ul {
+    display: flex;
+  }
+  .blog header nav .button {
+    display: flex;
+  }
+  .blog header nav .fa-bars {
+    display: none;
+  }
+  .blog main .main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .blog main .main .main_boxes {
+    width: 75%;
+  }
+  .blog main .main .main_boxes .boxes_box_1 h4 {
+    margin: 40px 0px;
+  }
+  .blog main .main .main_boxes .boxes_box_2 {
+    margin: 40px 0px;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+  }
+  .blog main .main .main_boxes .boxes_box_2 .box_img {
+    width: 48%;
+  }
+  .blog main .main .main_boxes .boxes_box_2 .box_text {
+    width: 48%;
+    line-height: 20px;
+  }
+  .blog main .main .main_boxes .boxes_box_2 .box_text p {
+    font-size: 20px;
+  }
+  .blog main .main .main_boxes .boxes_box_3 p {
+    font-size: 15px;
+  }
+  .blog main .main .main_boxes .boxes_box_4 .box_img {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+  .blog main .main .main_boxes .boxes_box_4 .box_img .img_text {
+    padding: 20px 10px;
+    margin: 20px 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 50px;
+  }
+  .blog main .main .main_boxes .boxes_box_5 .box {
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+  }
+  .blog main .main_blok_4 {
+    flex-wrap: wrap;
+  }
+  .blog main .main_blok_4 .mmm {
+    display: flex;
+    align-items: center;
+  }
+  .blog main .main_blok_4 .mmm .blok_4_text input {
+    width: 100%;
+  }
+  .blog main .main_blok_4 .mmm .blok_4_text .input input {
+    width: 49%;
+  }
+  .blog footer .container {
+    flex-wrap: wrap;
+    justify-content: space-around;
+    padding: 50px 20px;
+  }
+  .blog footer .container .i {
+    margin: 20px 0px;
+    display: flex;
+    gap: 25px;
+  }
+}
